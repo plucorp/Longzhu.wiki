@@ -1,1 +1,1 @@
-Welcome to the Longzhu wiki!
+[版本发布说明](/ReleaseNote)
