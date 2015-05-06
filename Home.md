@@ -1,3 +1,3 @@
-[版本发布说明](ReleaseNote)
+* [版本发布说明](ReleaseNote)
 
-[已知问题列表](Issues)
+* [已知问题列表](Issues)
